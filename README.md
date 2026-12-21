@@ -276,6 +276,7 @@
 | [0852-peak-index-in-a-mountain-array](https://github.com/TsZone0/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0997-find-the-town-judge](https://github.com/TsZone0/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/TsZone0/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+| [1051-height-checker](https://github.com/TsZone0/LeetCode/tree/master/1051-height-checker) |
 | [1672-richest-customer-wealth](https://github.com/TsZone0/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/TsZone0/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2073-time-needed-to-buy-tickets](https://github.com/TsZone0/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
@@ -344,6 +345,7 @@
 | [0594-longest-harmonious-subsequence](https://github.com/TsZone0/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/TsZone0/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0791-custom-sort-string](https://github.com/TsZone0/LeetCode/tree/master/0791-custom-sort-string) |
+| [1051-height-checker](https://github.com/TsZone0/LeetCode/tree/master/1051-height-checker) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/TsZone0/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## Recursion
 |  |
@@ -376,6 +378,7 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/TsZone0/LeetCode/tree/main/0561-array-partition/) | Easy |
+| [1051-height-checker](https://github.com/TsZone0/LeetCode/tree/master/1051-height-checker) |
 ## Backtracking
 |  |
 | ------- |
@@ -573,4 +576,8 @@
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/TsZone0/LeetCode/tree/master/0997-find-the-town-judge) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/TsZone0/LeetCode/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
