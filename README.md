@@ -37,6 +37,7 @@
 | [0415-add-strings](https://github.com/TsZone0/LeetCode/tree/main/0415-add-strings/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/TsZone0/LeetCode/tree/master/0657-robot-return-to-origin) |
 | [0682-baseball-game](https://github.com/TsZone0/LeetCode/tree/main/0682-baseball-game/) | Easy |
+| [1389-create-target-array-in-the-given-order](https://github.com/TsZone0/LeetCode/tree/master/1389-create-target-array-in-the-given-order) |
 | [2073-time-needed-to-buy-tickets](https://github.com/TsZone0/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/TsZone0/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/TsZone0/LeetCode/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -277,6 +278,7 @@
 | [0997-find-the-town-judge](https://github.com/TsZone0/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/TsZone0/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/TsZone0/LeetCode/tree/master/1051-height-checker) |
+| [1389-create-target-array-in-the-given-order](https://github.com/TsZone0/LeetCode/tree/master/1389-create-target-array-in-the-given-order) |
 | [1672-richest-customer-wealth](https://github.com/TsZone0/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/TsZone0/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2073-time-needed-to-buy-tickets](https://github.com/TsZone0/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
